@@ -36,13 +36,21 @@
 ### Events
 - As any user, I want to be able to view events.
    - Ideally I can sort the events by how I want to see them (location, date they will take place, price, etc) 
-- As a signed in user, I should be able to register for events & like them to add to an organized list 
-- As a signed in user, I want to be able to cancel a registration for an event, and also remove ones from my liked list. 
+- As a signed in user, I should be able to like the events to add them to a list. Also be able to remove from that list 
+- As a signed in user, I want to be able to make a new event
+    - As the user who made the event, I want to be able to edit or delete it. Also view a list of people who will attend 
 
 **Acceptance Criteria**
 - Events should be neatly laid out
 - Have a way to sort them
-- Be able to register for events as a logged-in user  
-- Be able to unregister for events as a logged-in user
 - Be able to add events of interest to a "liked" list 
 - Be able to remove them from "liked" list as well
+- User can create an event
+- User can edit & delete their own event
+
+### Registration
+- As a signed in user, I want to be able to register for an event
+- As a signed in user, I want to be able to unregister for an event as well 
+
+**Acceptance Criteria**
+- Authorized user should be able to register & unregister for events
