@@ -1,24 +1,20 @@
 ```javascript
-store = {
+var store = {
     session: {},
-    venues: {
-        venueId: {
-            venueData,
-            events: {
-                eventId: {
-                    eventData,
-                    user: (userData of host)
-                    categoryType: "category string"
-                }
-            }
-        optionalOrderedList: []
+    events: {
+        eventId: {
+            eventData,
+            user: (userData of host),
+            categoryType: "category string",
+            venueId
         },
+        optionalOrderedList: []
     },
     tickets: {
         ticketId: {
             ticketData,
             user: {userData of who booked ticket},
-            event: {eventData for this event}
+            event: { eventData for this event }
         },
         optionalOrderedList: []
     }
